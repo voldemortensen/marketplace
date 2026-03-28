@@ -1,0 +1,21 @@
+{
+  "name": "voldemortensen-plugins",
+  "owner": {
+    "name": "voldemortensen"
+  },
+  "metadata": {
+    "description": "voldemortensen's claude code plugin collection"
+  },
+  "plugins": [
+    {
+      "name": "snark-driven-development",
+      "source": {
+        "source": "github",
+        "repo": "voldemortensen/snark-driven-development"
+      },
+      "description": "Sharp, substance-backed snarky commentary throughout software development workflows",
+      "category": "workflow",
+      "tags": ["code-review", "debugging", "planning", "snark"]
+    }
+  ]
+}
