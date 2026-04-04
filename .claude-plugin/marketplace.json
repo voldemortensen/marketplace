@@ -16,6 +16,16 @@
       "description": "Sharp, substance-backed snarky commentary throughout software development workflows",
       "category": "workflow",
       "tags": ["code-review", "debugging", "planning", "snark"]
+    },
+    {
+      "name": "claude-notify",
+      "source": {
+        "source": "github",
+        "repo": "voldemortensen/claude-notify"
+      },
+      "description": "Desktop notifications for Claude Code events with terminal switching. macOS only.",
+      "category": "workflow",
+      "tags": ["notifications", "hooks", "macos", "terminal"]
     }
   ]
 }
